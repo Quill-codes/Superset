@@ -3,16 +3,21 @@
 @tailwind utilities;
 
 :root {
-  --background: #f7f4ed;
-  --foreground: #1c1c1c;
+  --background: #000000;
+  --foreground: #FFFFFF;
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-oswald), ui-sans-serif, system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+/* Enforce uppercase on all headings as per Lamborghini design */
+h1, h2, h3, h4, h5, h6 {
+  text-transform: uppercase;
 }
 
 @layer utilities {

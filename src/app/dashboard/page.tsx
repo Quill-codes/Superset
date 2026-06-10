@@ -1,111 +1,104 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import { Navigation } from "@/components/navigation";
 
 export default function Dashboard() {
   return (
-    <div className="min-h-screen bg-cream text-charcoal">
-      {/* Dashboard Nav */}
-      <header className="sticky top-0 z-50 w-full border-b border-cream-border bg-cream/90 backdrop-blur-md">
-        <div className="max-w-7xl mx-auto flex h-16 items-center justify-between px-6">
-          <div className="flex items-center gap-2">
-            <span className="font-semibold text-lg tracking-tight">AI Progress Coach</span>
-          </div>
-          <div className="flex items-center gap-4">
-            <Button variant="pill" size="sm">
-              <span className="flex items-center gap-2">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
-                Log Progress
-              </span>
-            </Button>
-            <div className="h-8 w-8 rounded-full bg-charcoal-40 overflow-hidden border border-cream-border flex items-center justify-center text-xs font-bold text-charcoal">
-              US
-            </div>
-          </div>
-        </div>
-      </header>
+    <div className="min-h-screen bg-black text-white font-sans">
+      <Navigation />
 
-      <main className="max-w-7xl mx-auto px-6 py-12">
+      <main className="max-w-[1440px] mx-auto px-10 py-16">
         {/* Welcome Section */}
-        <div className="mb-12">
-          <h1 className="text-[36px] font-semibold tracking-heading text-charcoal mb-2">
-            Welcome back, User
+        <div className="mb-16">
+          <h1 className="text-h2 md:text-h1 font-normal tracking-normal text-white uppercase mb-4">
+            WELCOME BACK
           </h1>
-          <p className="text-muted">You're on a 4-day tracking streak. Keep it up!</p>
+          <p className="text-body text-ash normal-case">SYSTEM STATUS: 4-DAY TRACKING STREAK ACTIVE.</p>
+          <div className="h-[1px] w-16 bg-lambo-gold mt-6"></div>
         </div>
 
         {/* Stats Bar */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
-          <div className="flex flex-col gap-1 border-l-2 border-charcoal-40 pl-4">
-            <span className="text-sm text-muted">Current Weight</span>
-            <span className="text-[36px] font-semibold tracking-heading text-charcoal leading-none">182.4</span>
-            <span className="text-xs font-medium text-muted">lbs</span>
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-dark-iron mb-16 border border-dark-iron">
+          <div className="bg-black p-6 flex flex-col">
+            <span className="text-label text-ash uppercase tracking-wide mb-2">CURRENT WEIGHT</span>
+            <div className="flex items-baseline gap-2">
+              <span className="text-h2 text-white leading-none">182.4</span>
+              <span className="text-caption text-ash">LBS</span>
+            </div>
           </div>
-          <div className="flex flex-col gap-1 border-l-2 border-charcoal-40 pl-4">
-            <span className="text-sm text-muted">Weight Change</span>
-            <span className="text-[36px] font-semibold tracking-heading text-charcoal leading-none">-1.2</span>
-            <span className="text-xs font-medium text-muted">This week</span>
+          <div className="bg-black p-6 flex flex-col">
+            <span className="text-label text-ash uppercase tracking-wide mb-2">WEIGHT CHANGE</span>
+            <div className="flex items-baseline gap-2">
+              <span className="text-h2 text-cyan-pulse leading-none">-1.2</span>
+              <span className="text-caption text-ash">THIS WEEK</span>
+            </div>
           </div>
-          <div className="flex flex-col gap-1 border-l-2 border-charcoal-40 pl-4">
-            <span className="text-sm text-muted">Goal Weight</span>
-            <span className="text-[36px] font-semibold tracking-heading text-charcoal leading-none">175.0</span>
-            <span className="text-xs font-medium text-muted">lbs</span>
+          <div className="bg-black p-6 flex flex-col">
+            <span className="text-label text-ash uppercase tracking-wide mb-2">GOAL WEIGHT</span>
+            <div className="flex items-baseline gap-2">
+              <span className="text-h2 text-white leading-none">175.0</span>
+              <span className="text-caption text-ash">LBS</span>
+            </div>
           </div>
-          <div className="flex flex-col gap-1 border-l-2 border-charcoal-40 pl-4">
-            <span className="text-sm text-muted">Current Streak</span>
-            <span className="text-[36px] font-semibold tracking-heading text-charcoal leading-none">4</span>
-            <span className="text-xs font-medium text-muted">Days</span>
+          <div className="bg-black p-6 flex flex-col">
+            <span className="text-label text-ash uppercase tracking-wide mb-2">CURRENT STREAK</span>
+            <div className="flex items-baseline gap-2">
+              <span className="text-h2 text-lambo-gold leading-none">4</span>
+              <span className="text-caption text-ash">DAYS</span>
+            </div>
           </div>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid lg:grid-cols-3 gap-8">
           {/* Main Column */}
-          <div className="md:col-span-2 space-y-8">
+          <div className="lg:col-span-2 space-y-8">
             {/* AI Report Card */}
-            <Card>
-              <CardHeader>
-                <div className="flex items-center justify-between">
-                  <CardTitle>Latest AI Insights</CardTitle>
-                  <span className="px-3 py-1 bg-charcoal text-cream-offwhite rounded-pill text-xs font-medium shadow-inset-dark">
-                    Good Progress
-                  </span>
-                </div>
-                <CardDescription>Generated today based on your latest inputs.</CardDescription>
+            <Card padding="lg">
+              <CardHeader className="flex flex-row items-center justify-between space-y-0">
+                <CardTitle>LATEST AI INSIGHTS</CardTitle>
+                <span className="px-3 py-1 bg-charcoal border border-ash/30 text-white text-micro uppercase tracking-wide">
+                  GOOD PROGRESS
+                </span>
               </CardHeader>
-              <CardContent className="space-y-4">
-                <p className="text-charcoal text-base">
+              <CardContent className="space-y-6">
+                <p className="text-white text-body-lg normal-case leading-relaxed">
                   Your weight is trending down slightly, which aligns perfectly with your recomposition goal. You've maintained strength in your main lifts while losing 1.2lbs this week.
                 </p>
-                <div className="grid grid-cols-2 gap-4 pt-4 border-t border-cream-border">
+                <div className="grid md:grid-cols-2 gap-8 pt-8 border-t border-dark-iron">
                   <div>
-                    <h4 className="text-sm font-semibold mb-2">What's Improving</h4>
-                    <ul className="text-sm text-muted space-y-1">
-                      <li className="flex items-center gap-2">
-                        <span className="h-1.5 w-1.5 rounded-full bg-charcoal"></span> Waist measurement (-0.5in)
+                    <h4 className="text-caption text-ash uppercase tracking-wide mb-4">WHAT'S IMPROVING</h4>
+                    <ul className="text-body text-white space-y-3 normal-case">
+                      <li className="flex items-start gap-3">
+                        <span className="text-cyan-pulse mt-1">►</span> Waist measurement (-0.5in)
                       </li>
-                      <li className="flex items-center gap-2">
-                        <span className="h-1.5 w-1.5 rounded-full bg-charcoal"></span> Squat volume
+                      <li className="flex items-start gap-3">
+                        <span className="text-cyan-pulse mt-1">►</span> Squat volume (+5%)
                       </li>
                     </ul>
                   </div>
                   <div>
-                    <h4 className="text-sm font-semibold mb-2">Recommendation</h4>
-                    <p className="text-sm text-muted">
+                    <h4 className="text-caption text-ash uppercase tracking-wide mb-4">RECOMMENDATION</h4>
+                    <p className="text-body text-smoke normal-case">
                       You might be plateauing on bench press. Try increasing rest times to 3 minutes for your heavy sets next workout.
                     </p>
                   </div>
+                </div>
+                <div className="pt-4">
+                  <Button variant="ghost" size="sm">VIEW FULL REPORT</Button>
                 </div>
               </CardContent>
             </Card>
 
             {/* Weight Chart Placeholder */}
-            <Card>
+            <Card padding="lg">
               <CardHeader>
-                <CardTitle>Weight Trend</CardTitle>
-                <CardDescription>Last 30 days</CardDescription>
+                <CardTitle>WEIGHT TREND</CardTitle>
+                <CardDescription className="uppercase tracking-wide">LAST 30 DAYS</CardDescription>
               </CardHeader>
               <CardContent>
-                <div className="h-64 w-full rounded-md border border-cream-border bg-charcoal-3 flex items-center justify-center">
-                  <span className="text-muted text-sm">Chart Placeholder</span>
+                <div className="h-80 w-full border border-dark-iron bg-black flex items-center justify-center relative overflow-hidden">
+                  <div className="absolute inset-0 opacity-20" style={{ backgroundImage: "radial-gradient(#333 1px, transparent 1px)", backgroundSize: "20px 20px" }}></div>
+                  <span className="text-ash text-caption uppercase tracking-widest z-10">TELEMETRY DATA UNAVAILABLE</span>
                 </div>
               </CardContent>
             </Card>
@@ -114,39 +107,48 @@ export default function Dashboard() {
           {/* Sidebar */}
           <div className="space-y-8">
             {/* Quick Actions */}
-            <Card>
+            <Card padding="lg">
               <CardHeader>
-                <CardTitle>Quick Actions</CardTitle>
+                <CardTitle>QUICK ACTIONS</CardTitle>
               </CardHeader>
-              <CardContent className="flex flex-col gap-3">
-                <Button variant="ghost" className="justify-start">Log Body Weight</Button>
-                <Button variant="ghost" className="justify-start">Add Progress Photo</Button>
-                <Button variant="ghost" className="justify-start">Record Workout</Button>
+              <CardContent className="flex flex-col gap-4">
+                <Button variant="primary" className="w-full justify-between">
+                  LOG BODY WEIGHT
+                  <span className="text-black font-bold">→</span>
+                </Button>
+                <Button variant="ghost" className="w-full justify-between">
+                  ADD PROGRESS PHOTO
+                  <span className="text-white font-bold">→</span>
+                </Button>
+                <Button variant="ghost" className="w-full justify-between">
+                  RECORD WORKOUT
+                  <span className="text-white font-bold">→</span>
+                </Button>
               </CardContent>
             </Card>
 
             {/* Recent Workouts */}
-            <Card>
+            <Card padding="lg">
               <CardHeader>
-                <CardTitle>Recent Workouts</CardTitle>
+                <CardTitle>RECENT WORKOUTS</CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="space-y-4">
-                  <div className="flex justify-between items-center border-b border-cream-border pb-3">
+                <div className="space-y-6">
+                  <div className="flex justify-between items-start border-b border-dark-iron pb-4">
                     <div>
-                      <p className="font-medium text-sm text-charcoal">Upper Body Power</p>
-                      <p className="text-xs text-muted">Yesterday</p>
+                      <p className="font-normal text-body text-white uppercase tracking-wide">UPPER BODY POWER</p>
+                      <p className="text-label text-ash mt-1 tracking-wide">YESTERDAY</p>
                     </div>
-                    <span className="text-sm text-charcoal font-medium">12 sets</span>
+                    <span className="text-label text-lambo-gold bg-lambo-gold/10 px-2 py-1 tracking-wide">12 SETS</span>
                   </div>
-                  <div className="flex justify-between items-center border-b border-cream-border pb-3">
+                  <div className="flex justify-between items-start border-b border-dark-iron pb-4">
                     <div>
-                      <p className="font-medium text-sm text-charcoal">Lower Body Hypertrophy</p>
-                      <p className="text-xs text-muted">3 days ago</p>
+                      <p className="font-normal text-body text-white uppercase tracking-wide">LOWER HYPERTROPHY</p>
+                      <p className="text-label text-ash mt-1 tracking-wide">3 DAYS AGO</p>
                     </div>
-                    <span className="text-sm text-charcoal font-medium">16 sets</span>
+                    <span className="text-label text-lambo-gold bg-lambo-gold/10 px-2 py-1 tracking-wide">16 SETS</span>
                   </div>
-                  <Button variant="cream" size="sm" className="w-full mt-2">View History</Button>
+                  <Button variant="white" size="sm" className="w-full mt-4">VIEW ALL HISTORY</Button>
                 </div>
               </CardContent>
             </Card>

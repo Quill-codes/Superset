@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
-import { Outfit } from "next/font/google";
+import { Oswald } from "next/font/google";
 import "./globals.css";
 
-const outfit = Outfit({
-  variable: "--font-outfit",
+const oswald = Oswald({
+  variable: "--font-oswald",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "AI Gym Progress Coach",
+  title: "SUPERSET",
   description: "Track your fitness progress and get AI-powered insights.",
 };
 
@@ -18,8 +18,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={outfit.variable}>
-      <body className="antialiased text-charcoal bg-cream min-h-screen selection:bg-charcoal/10">
+    <html lang="en" className={oswald.variable}>
+      <body className="antialiased text-white bg-black min-h-screen selection:bg-lambo-gold selection:text-black">
         {children}
       </body>
     </html>

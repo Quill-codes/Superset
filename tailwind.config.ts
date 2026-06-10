@@ -9,47 +9,59 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        cream: {
-          DEFAULT: "#f7f4ed",
-          surface: "#f7f4ed",
-          border: "#eceae4",
-          offwhite: "#fcfbf8",
-        },
-        charcoal: {
-          DEFAULT: "#1c1c1c",
-          100: "#1c1c1c",
-          83: "rgba(28,28,28,0.83)",
-          82: "rgba(28,28,28,0.82)",
-          40: "rgba(28,28,28,0.4)",
-          4: "rgba(28,28,28,0.04)",
-          3: "rgba(28,28,28,0.03)",
-        },
-        muted: "#5f5f5d",
-      },
-      boxShadow: {
-        'inset-dark': 'rgba(255,255,255,0.2) 0px 0.5px 0px 0px inset, rgba(0,0,0,0.2) 0px 0px 0px 0.5px inset, rgba(0,0,0,0.05) 0px 1px 2px 0px',
-        'soft-focus': 'rgba(0,0,0,0.1) 0px 4px 12px',
+        black: "#000000",
+        white: "#FFFFFF",
+        charcoal: "#202020",
+        "dark-iron": "#181818",
+        ash: "#7D7D7D",
+        smoke: "#F5F5F5",
+        "lambo-gold": "#FFC000",
+        "lambo-dark-gold": "#917300",
+        "teal-action": "#1EAEDB",
+        "cyan-pulse": "#29ABE2",
+        "link-blue": "#3860BE"
       },
       borderRadius: {
-        'micro': '4px',
-        'standard': '6px',
-        'comfortable': '8px',
-        'card': '12px',
-        'container': '16px',
-        'pill': '9999px',
+        'micro': '2px',
+        'standard': '0px',
+        'comfortable': '0px',
+        'card': '0px',
+        'container': '0px',
+        'pill': '0px', // Replaced with 0px per lambo rules
+        'toggle': '20px'
       },
       fontFamily: {
-        sans: ['var(--font-outfit)', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        sans: ['var(--font-oswald)', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       },
       letterSpacing: {
-        'tighter': '-0.04em',
-        'tight': '-0.02em',
-        'normal': '0em',
-        'wide': '0.02em',
-        'hero': '-1.5px',
-        'display': '-1.2px',
-        'heading': '-0.9px',
+        'negative': '-0.42px',
+        'normal': '0px',
+        'positive': '0.2px',
+        'wide': '0.96px',
       },
+      lineHeight: {
+        'display': '0.92',
+        'heading': '1.13',
+        'subheading': '1.19',
+        'tight': '1.00',
+        'body': '1.50'
+      },
+      fontSize: {
+        'micro': '10px',
+        'label': '12px',
+        'caption': '14px',
+        'btn-sm': '13px',
+        'btn-base': '14.4px',
+        'btn-lg': '16px',
+        'body': '16px',
+        'body-lg': '18px',
+        'h4': '24px',
+        'h3': '27px',
+        'h2': '40px',
+        'h1': '54px',
+        'display-2': '80px',
+        'hero': '120px'
+      }
     },
   },
   plugins: [],

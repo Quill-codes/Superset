@@ -8,12 +8,12 @@ const Card = React.forwardRef<
   <div
     ref={ref}
     className={cn(
-      "rounded-card border border-cream-border bg-cream text-charcoal",
+      "rounded-standard bg-charcoal text-white", // 0px radius, charcoal surface
       {
         "p-0": padding === "none",
         "p-4": padding === "sm",
         "p-6": padding === "md",
-        "p-8": padding === "lg",
+        "p-10": padding === "lg",
       },
       className
     )}
@@ -28,7 +28,7 @@ const CardHeader = React.forwardRef<
 >(({ className, ...props }, ref) => (
   <div
     ref={ref}
-    className={cn("flex flex-col space-y-1.5 mb-4", className)}
+    className={cn("flex flex-col space-y-2 mb-6", className)}
     {...props}
   />
 ));
@@ -41,7 +41,7 @@ const CardTitle = React.forwardRef<
   <h3
     ref={ref}
     className={cn(
-      "text-xl font-normal leading-tight tracking-normal text-charcoal",
+      "text-h4 font-normal leading-tight tracking-normal uppercase text-white",
       className
     )}
     {...props}
@@ -55,7 +55,7 @@ const CardDescription = React.forwardRef<
 >(({ className, ...props }, ref) => (
   <p
     ref={ref}
-    className={cn("text-sm text-muted", className)}
+    className={cn("text-body text-ash", className)}
     {...props}
   />
 ));
@@ -75,7 +75,7 @@ const CardFooter = React.forwardRef<
 >(({ className, ...props }, ref) => (
   <div
     ref={ref}
-    className={cn("flex items-center mt-6 pt-0", className)}
+    className={cn("flex items-center mt-6 pt-0 border-t border-dark-iron", className)}
     {...props}
   />
 ));
